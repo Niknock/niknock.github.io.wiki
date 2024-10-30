@@ -1,1 +1,0 @@
-Drag and Drop `**NKHD_Dialog**` into your Server!
