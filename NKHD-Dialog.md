@@ -1,1 +1,0 @@
-![nkhd_dialog](https://github.com/user-attachments/assets/1f42f9d8-283d-4495-8e17-8c7f35e79ebf)
